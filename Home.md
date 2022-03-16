@@ -31,3 +31,6 @@ Service installed but not started. From now on, it must be started and stopped b
     C:\LicenseServer\backsol\_build\prod\rel\backsol\erts-12.1.5\bin\erlsrv.exe list
     C:\LicenseServer\backsol\_build\prod\rel\backsol\erts-12.1.5\bin\erlsrv.exe help
 ```
+
+
+truncate table history restart identity;
